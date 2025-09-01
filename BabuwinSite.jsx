@@ -1,0 +1,7 @@
+export default function BabuwinSite() {
+  return (
+    <div className="p-10 text-center text-3xl font-bold text-orange-600">
+      BABUWIN Website Template
+    </div>
+  );
+}
